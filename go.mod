@@ -13,7 +13,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/feature/s3/manager v1.23.42
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.4
 	github.com/aws/smithy-go v1.33.1
-	github.com/creack/pty v1.1.24
+	github.com/creack/pty v1.1.25
 	github.com/google/go-containerregistry v0.22.1
 	github.com/urfave/cli/v3 v3.17.0
 	golang.org/x/sync v0.25.0
